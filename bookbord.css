@@ -1,0 +1,311 @@
+/* ========================================
+   GENERAL
+======================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Bodoni 72", serif;
+  background-color: #f7ecda;
+  color: #292525;
+}
+
+/* ========================================
+   TYPOGRAFI
+======================================== */
+
+/* H1 - Hovedoverskrifter */
+h1 {
+  font-family: "Montaga", serif;
+  font-weight: normal;
+}
+
+/* H2 og H3 - Underoverskrifter */
+h2,
+h3 {
+  font-family: "Helvetica", sans-serif;
+  font-weight: normal;
+}
+
+/* Brødtekst */
+p {
+  font-family: "Bodoni 72", serif;
+  line-height: 1.8;
+}
+
+/* HEADER / TOPMENU */
+
+.topmenu .logo img {
+  height: 50px;
+  display: block;
+  transform: scale(1.6);
+  transform-origin: left center;
+}
+
+.topmenu {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #90202d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 40px;
+}
+
+.topmenu .logo {
+  color: #f3e3cc;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.topmenu nav {
+  display: flex;
+  gap: 32px;
+}
+
+.topmenu nav a {
+  color: #f3e3cc;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: initial;
+}
+
+.topmenu nav a:hover {
+  text-decoration: underline;
+}
+/* ========================================
+   BOOKING PAGE
+======================================== */
+
+.booking-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  text-align: center;
+}
+
+/* ========================================
+   INTRO
+======================================== */
+
+.booking-intro {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.eyebrow {
+  color: #90202d;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.booking-intro h1 {
+  font-family: "Montaga", serif;
+  font-size: 52px;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+.booking-intro p {
+  font-size: 15px;
+  color: #777;
+}
+
+/* ========================================
+   FORMULAR
+======================================== */
+
+.booking-form {
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.form-section {
+  margin-bottom: 55px;
+}
+
+.form-section h2 {
+  font-family: "Helvetica", sans-serif;
+  font-size: 22px;
+  font-weight: normal;
+  text-align: center;
+  color: #90202d;
+  margin-bottom: 30px;
+}
+
+/* FORM GRID */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* FORM GROUP */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  font-family: "Bodoni 72", serif;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 15px;
+  background-color: transparent;
+  border: 1px solid #d4c9c5;
+  font-family: "Bodoni 72", serif;
+  font-size: 16px;
+  color: #292525;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #90202d;
+}
+
+.form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* ========================================
+   BOOKING BUTTON
+======================================== */
+
+.booking-button {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  background-color: #90202d;
+  color: #ffffff;
+
+  font-family: "Bodoni 72", serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.booking-button:hover {
+  background-color: #6f1722;
+}
+
+/* CONFIRMATION */
+
+.confirmation {
+  margin-top: 20px;
+  text-align: center;
+  color: #90202d;
+  font-size: 14px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 700px) {
+  .topmenu {
+    padding: 8px 40px;
+  }
+
+  .topmenu nav {
+    gap: 32px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .booking-intro h1 {
+    font-size: 38px;
+  }
+
+  .booking-page {
+    padding: 60px 20px;
+  }
+}
+
+.footer {
+  background: #e9d1b1;
+  color: #5c1117;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px 50px 40px;
+  margin-top: 60px;
+}
+
+.footer-kolonne {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer h4 {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.footer .center {
+  text-align: center;
+}
+.footer .mellemrum {
+  margin-top: 14px;
+}
+
+.footer p,
+.footer a {
+  font-size: 12px;
+  margin: 0;
+  color: #5c1117;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  opacity: 0.7;
+}
+
+.footer i {
+  width: 14px;
+  margin-right: 3px;
+}
+
+.ikon-række {
+  display: flex;
+  gap: 14px;
+}
+
+.kontakt {
+  display: flex;
+  gap: 30px;
+}
+
+.kontakt div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

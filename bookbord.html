@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book bord</title>
+    <link rel="icon" type="image/svg+xml" href="virksomhedsbilleder/faviconrodsvg.svg" />
+    <link rel="stylesheet" href="bookbord.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montaga&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="topmenu">
+      <a href="forside.html" class="logo">
+        <img src="virksomhedsbilleder/logolys.svg" alt="Restaurantens logo" />
+      </a>
+
+      <nav>
+        <a href="forside.html">Forside</a>
+        <a href="menukort.html">Menu</a>
+        <a href="vinkort.html">Vin</a>
+        <a href="bookbord.html" class="active">Book bord</a>
+        <a href="galleri.html">Om os</a>
+      </nav>
+    </header>
+
+    <!-- BOOKING SIDE -->
+    <main class="booking-page">
+      <section class="booking-intro">
+        <h1>Book et bord</h1>
+        <p>Vi glæder os til at byde dig velkommen. Udfyld formularen nedenfor for at reservere dit bord.</p>
+      </section>
+
+      <!-- BOOKING FORMULAR -->
+      <form class="booking-form" id="bookingForm">
+        <div class="form-section">
+          <h2>Din reservation</h2>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="date">Vælg dato</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+
+            <div class="form-group">
+              <label for="time">Vælg tidspunkt</label>
+              <select id="time" name="time" required>
+                <option value="">Vælg tidspunkt</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+                <option>19:00</option>
+                <option>20:00</option>
+                <option>21:00</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Antal gæster</label>
+              <select id="guests" name="guests" required>
+                <option value="">Antal personer</option>
+                <option>1 person</option>
+                <option>2 personer</option>
+                <option>3 personer</option>
+                <option>4 personer</option>
+                <option>5 personer</option>
+                <option>6 personer</option>
+                <option>7 personer</option>
+                <option>8 personer</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h2>Dine informationer</h2>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Fulde navn</label>
+              <input type="text" id="name" name="name" placeholder="Dit navn" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="din@email.dk" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Telefonnummer</label>
+              <input type="tel" id="phone" name="phone" placeholder="+45 12 34 56 78" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Eventuelle ønsker</label>
+            <textarea id="message" name="message" placeholder="Skriv dine ønsker her..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="booking-button">Send reservation</button>
+
+        <p id="confirmation" class="confirmation"></p>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+
+    <footer class="footer">
+      <div class="footer-kolonne">
+        <h4>Barlie</h4>
+        <div class="ikon-række">
+          <a href="#"><i class="fa-brands fa-square-facebook"></i> Facebook</a><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        </div>
+        <h4 class="mellemrum">Barlito</h4>
+        <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+      </div>
+      <div class="footer-kolonne">
+        <h4>Find smileys</h4>
+        <a href="#">Barlie</a><a href="#">Barlito</a>
+      </div>
+      <div class="footer-kolonne">
+        <h4 class="center">Find Barlie</h4>
+        <div class="kontakt">
+          <div>
+            <a href="tel:+4520576750"><i class="fa-solid fa-phone"></i> <u>+45 20 57 67 50</u></a> <a href="mailto:hello@barlie.dk"><i class="fa-regular fa-envelope"></i> <u>hello@barlie.dk</u></a>
+          </div>
+          <div>
+            <p><i class="fa-solid fa-location-dot"></i> Fredericiagade 78, 1310 København</p>
+            <p><i class="fa-solid fa-building"></i> CVR: 40066365</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-kolonne">
+        <h4 class="center">Find Barlito</h4>
+        <div class="kontakt">
+          <div>
+            <a href="tel:+4531565719"><i class="fa-solid fa-phone"></i> <u>+45 31 56 57 19</u></a> <a href="mailto:hello@barlito.dk"><i class="fa-regular fa-envelope"></i> <u>hello@barlito.dk</u></a>
+          </div>
+          <div>
+            <p><i class="fa-solid fa-location-dot"></i> Esplanaden 7B 1263 København K.</p>
+            <p><i class="fa-solid fa-building"></i> CVR: 45721515</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

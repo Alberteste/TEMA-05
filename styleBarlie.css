@@ -1,0 +1,255 @@
+/* ------------------------------
+   Grundopsætning
+--------------------------------- */
+:root {
+  --burgundy: #90202d;
+  --cream: #f7ecda;
+  --footer: #e9d1b1;
+  --footer-text: #5c1117;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: #130f0d;
+  font-family: "Montaga", Georgia, serif;
+}
+
+/* ------------------------------
+   Header og navigation
+--------------------------------- */
+
+/* HEADER / TOPMENU */
+
+/* HEADER / TOPMENU */
+
+.topmenu .logo img {
+  height: 50px;
+  display: block;
+  transform: scale(1.6);
+  transform-origin: left center;
+}
+
+.topmenu {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #90202d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 40px;
+}
+
+.topmenu .logo {
+  color: #f3e3cc;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.topmenu nav {
+  display: flex;
+  gap: 32px;
+}
+
+.topmenu nav a {
+  color: #f3e3cc;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: initial;
+}
+
+.topmenu nav a:hover {
+  text-decoration: underline;
+}
+
+/* ------------------------------
+   Intro / brødtekst
+--------------------------------- */
+main {
+  width: 100%;
+  padding: 100px 5% 150px;
+}
+
+.intro {
+  max-width: 1000px;
+  margin: 0 auto 112px;
+  text-align: center;
+}
+
+.intro h1 {
+  margin: 0 0 30px;
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.intro p {
+  margin: 0;
+  font-size: clamp(17px, 1.75vw, 21px);
+  line-height: 1.48;
+}
+
+/* ------------------------------
+   Galleri – 3 kolonner x 2 rækker
+--------------------------------- */
+.gallery {
+  width: min(100%, 875px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 40px;
+}
+
+.gallery-item {
+  margin: 0;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.035);
+}
+
+/* ------------------------------
+   Footer
+--------------------------------- */
+
+.footer {
+  background: #e9d1b1;
+  color: #5c1117;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px 50px 40px;
+  margin-top: 60px;
+}
+
+.footer-kolonne {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer h4 {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.footer .center {
+  text-align: center;
+}
+.footer .mellemrum {
+  margin-top: 14px;
+}
+
+.footer p,
+.footer a {
+  font-size: 12px;
+  margin: 0;
+  color: #5c1117;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  opacity: 0.7;
+}
+
+.footer i {
+  width: 14px;
+  margin-right: 3px;
+}
+
+.ikon-række {
+  display: flex;
+  gap: 14px;
+}
+
+.kontakt {
+  display: flex;
+  gap: 30px;
+}
+
+.kontakt div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ------------------------------
+   Tablet og mobil
+--------------------------------- */
+@media (max-width: 700px) {
+  .topmenu {
+    min-height: 62px;
+    padding: 12px 5%;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .topmenu nav {
+    width: 100%;
+    margin: 0;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 10px;
+  }
+
+  main {
+    padding: 65px 6% 85px;
+  }
+
+  .intro {
+    margin-bottom: 60px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .site-footer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 18px;
+    padding: 28px 6%;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 420px) {
+  .gallery {
+    grid-template-columns: 1fr;
+    max-width: 330px;
+  }
+
+  .intro p {
+    font-size: 17px;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr 1fr;
+  }
+}

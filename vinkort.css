@@ -1,0 +1,176 @@
+body {
+  background-color: #f3e3cc;
+  margin: 0;
+}
+
+/===== TOPMENU ===== .topmenu {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #90202d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 40px;
+}
+.topmenu .logo img {
+  height: 50px;
+  display: block;
+  transform: scale(1.6);
+  transform-origin: left center;
+}
+.topmenu nav {
+  display: flex;
+  gap: 32px;
+}
+.topmenu nav a {
+  color: #f3e3cc;
+  text-decoration: none;
+  font-size: 16px;
+}
+.topmenu nav a:hover {
+  text-decoration: underline;
+}
+/ ===== MENUKORT / VINKORT ===== / .menukort {
+  background: #5c1117;
+  color: #f3e3cc;
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 50px 40px;
+}
+/ overskriften man klikker på / summary {
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: 36px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f3e3cc;
+  margin: 30px 10% 0;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary:hover {
+  opacity: 0.8;
+}
+.tider {
+  text-align: center;
+  font-size: 14px;
+  margin: 16px 0 0;
+}
+/ indholdet der folder ud / .indhold {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+  padding: 40px 0 10px;
+}
+details h3 {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0;
+}
+details p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 2px 0 0;
+}
+details .en {
+  font-size: 14px;
+  opacity: 0.8;
+}
+.ny-gruppe {
+  margin-top: 24px;
+}
+/ underoverskrifter i vinkortet (Champagne, Frankrig osv.) / .undertitel {
+  font-size: 18px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 24px 0 0;
+}
+/ "Vi anbefaler at dele..." / .note {
+  position: absolute;
+  left: 0;
+  top: 40px;
+  width: 180px;
+  text-align: center;
+  font-size: 13px;
+  font-style: italic;
+  margin: 0;
+}
+/ blød animation / details::details-content {
+  height: 0;
+  overflow: hidden;
+  transition:
+    height 0.4s ease,
+    content-visibility 0.4s allow-discrete;
+}
+details[open]::details-content {
+  height: auto;
+}
+:root {
+  interpolate-size: allow-keywords;
+}
+/===== FOOTER ==== / .footer {
+  background: #e9d1b1;
+  color: #5c1117;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px 50px 40px;
+  margin-top: 60px;
+}
+.footer-kolonne {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.footer h4 {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.footer .center {
+  text-align: center;
+}
+.footer .mellemrum {
+  margin-top: 14px;
+}
+.footer p,
+.footer a {
+  font-size: 12px;
+  margin: 0;
+  color: #5c1117;
+  text-decoration: none;
+}
+.footer a:hover {
+  opacity: 0.7;
+}
+.footer i {
+  width: 14px;
+  margin-right: 3px;
+}
+.footer .ikon-række {
+  display: flex;
+  gap: 14px;
+}
+.footer .kontakt {
+  display: flex;
+  gap: 30px;
+}
+.footer .kontakt div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+/ ===== MOBIL ===== / @media (max-width: 700px) {
+  .note {
+    position: static;
+    width: auto;
+  }
+}
